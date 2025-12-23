@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6F572B-4D19-4E53-B7E5-ABB9948EABAD}|Backend\\NOIR925.API\\NOIR925.API.csproj|c:\\users\\admin\\source\\repos\\noir925web\\backend\\noir925.api\\noir925.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3A6F572B-4D19-4E53-B7E5-ABB9948EABAD}|Backend\\NOIR925.API\\NOIR925.API.csproj|solutionrelative:backend\\noir925.api\\noir925.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6F572B-4D19-4E53-B7E5-ABB9948EABAD}|Backend\\NOIR925.API\\NOIR925.API.csproj|c:\\users\\admin\\source\\repos\\noir925web\\backend\\noir925.api\\noir925.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3A6F572B-4D19-4E53-B7E5-ABB9948EABAD}|Backend\\NOIR925.API\\NOIR925.API.csproj|solutionrelative:backend\\noir925.api\\noir925.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C49024-3DE6-4D31-9A46-603E91C07CB6}|Backend\\NOIR925.Infrastructure\\NOIR925.Infrastructure.csproj|c:\\users\\admin\\source\\repos\\noir925web\\backend\\noir925.infrastructure\\noir925.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{52C49024-3DE6-4D31-9A46-603E91C07CB6}|Backend\\NOIR925.Infrastructure\\NOIR925.Infrastructure.csproj|solutionrelative:backend\\noir925.infrastructure\\noir925.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0506740F-3BA6-4243-B7C1-D1270CC8D76D}|Backend\\NOIR925.Application\\NOIR925.Application.csproj|c:\\users\\admin\\source\\repos\\noir925web\\backend\\noir925.application\\noir925.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0506740F-3BA6-4243-B7C1-D1270CC8D76D}|Backend\\NOIR925.Application\\NOIR925.Application.csproj|solutionrelative:backend\\noir925.application\\noir925.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C68658-C847-42F1-B33D-8EE2F1656212}|Backend\\NOIR925.Domain\\NOIR925.Domain.csproj|c:\\users\\admin\\source\\repos\\noir925web\\backend\\noir925.domain\\noir925.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D7C68658-C847-42F1-B33D-8EE2F1656212}|Backend\\NOIR925.Domain\\NOIR925.Domain.csproj|solutionrelative:backend\\noir925.domain\\noir925.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NOIR925.API.http",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.API\\NOIR925.API.http",
+              "RelativeDocumentMoniker": "Backend\\NOIR925.API\\NOIR925.API.http",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.API\\NOIR925.API.http",
+              "RelativeToolTip": "Backend\\NOIR925.API\\NOIR925.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-17T06:30:41.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NOIR925.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.Infrastructure\\NOIR925.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Backend\\NOIR925.Infrastructure\\NOIR925.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.Infrastructure\\NOIR925.Infrastructure.csproj",
+              "RelativeToolTip": "Backend\\NOIR925.Infrastructure\\NOIR925.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T06:26:19.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NOIR925.API",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.API\\NOIR925.API.csproj",
+              "RelativeDocumentMoniker": "Backend\\NOIR925.API\\NOIR925.API.csproj",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.API\\NOIR925.API.csproj",
+              "RelativeToolTip": "Backend\\NOIR925.API\\NOIR925.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T06:18:27.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NOIR925.Application",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.Application\\NOIR925.Application.csproj",
+              "RelativeDocumentMoniker": "Backend\\NOIR925.Application\\NOIR925.Application.csproj",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.Application\\NOIR925.Application.csproj",
+              "RelativeToolTip": "Backend\\NOIR925.Application\\NOIR925.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T06:17:47.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NOIR925.Domain",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.Domain\\NOIR925.Domain.csproj",
+              "RelativeDocumentMoniker": "Backend\\NOIR925.Domain\\NOIR925.Domain.csproj",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\NOIR925Web\\Backend\\NOIR925.Domain\\NOIR925.Domain.csproj",
+              "RelativeToolTip": "Backend\\NOIR925.Domain\\NOIR925.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T06:17:27.976Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

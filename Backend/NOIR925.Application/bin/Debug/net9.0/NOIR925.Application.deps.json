@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "NOIR925.Application/1.0.0": {
+        "dependencies": {
+          "NOIR925.Domain": "1.0.0"
+        },
+        "runtime": {
+          "NOIR925.Application.dll": {}
+        }
+      },
+      "NOIR925.Domain/1.0.0": {
+        "runtime": {
+          "NOIR925.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "NOIR925.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NOIR925.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

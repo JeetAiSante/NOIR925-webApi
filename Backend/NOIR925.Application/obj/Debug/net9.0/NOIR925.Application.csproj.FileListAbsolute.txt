@@ -1,0 +1,15 @@
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\bin\Debug\net9.0\NOIR925.Application.deps.json
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\bin\Debug\net9.0\NOIR925.Application.dll
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\bin\Debug\net9.0\NOIR925.Application.pdb
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\bin\Debug\net9.0\NOIR925.Domain.dll
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\bin\Debug\net9.0\NOIR925.Domain.pdb
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\NOIR925.Application.csproj.AssemblyReference.cache
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\NOIR925.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\NOIR925.Application.AssemblyInfoInputs.cache
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\NOIR925.Application.AssemblyInfo.cs
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\NOIR925.Application.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\NOIR925..4227A9B9.Up2Date
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\NOIR925.Application.dll
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\refint\NOIR925.Application.dll
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\NOIR925.Application.pdb
+C:\Users\admin\source\repos\NOIR925Web\Backend\NOIR925.Application\obj\Debug\net9.0\ref\NOIR925.Application.dll

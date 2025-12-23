@@ -1,0 +1,23 @@
+@NOIR925.API_HostAddress = http://localhost:5281
+
+### Get all products
+GET {{NOIR925.API_HostAddress}}/api/product
+Accept: application/json
+
+###
+
+### Get product by id
+GET {{NOIR925.API_HostAddress}}/api/product/1
+Accept: application/json
+
+###
+
+### Create product
+POST {{NOIR925.API_HostAddress}}/api/product
+Content-Type: application/json
+
+{
+  "name": "Silver Ring",
+  "price": 2999,
+  "categoryId": 1
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - NOIR925</title>
+    <link rel="stylesheet" href="C:\Users\admin\source\repos\NOIR925Web\Frontend\assets\css\bootstrap.min.css">
+    <link rel="stylesheet" href="C:\Users\admin\source\repos\NOIR925Web\Frontend\assets\css\site.css">
+</head>
+<body>
+<div id="cursor"></div>
+
+<header class="header">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="index.html">NOIR925</a>
+    </nav>
+</header>
+
+<section class="cart py-5">
+    <div class="container">
+        <h2 class="section-title mb-4">Shopping Cart</h2>
+        <table class="table table-dark table-hover">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                    <th>Total</th>
+                    <th>Remove</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Silver Bloom Ring</td>
+                    <td>₹4,999</td>
+                    <td><input type="number" value="1" min="1" class="form-control w-50"></td>
+                    <td>₹4,999</td>
+                    <td><button class="btn btn-outline-light btn-sm">X</button></td>
+                </tr>
+                <!-- Repeat cart items dynamically -->
+            </tbody>
+        </table>
+
+        <div class="cart-summary mt-4 text-end">
+            <h4>Total: ₹4,999</h4>
+            <a href="checkout.html" class="btn btn-outline-light btn-lg mt-3">Proceed to Checkout</a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer py-4 bg-dark text-light text-center">
+    <p>&copy; 2025 NOIR925. All Rights Reserved.</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/cursor.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
